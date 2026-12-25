@@ -365,3 +365,15 @@ footer{background:#fff;margin-top:0}
     .row2{grid-template-columns:1fr}
   }
   .svc-row>*{min-width:0}
+
+/* ---------- Pages légales ---------- */
+.legal{max-width:780px}
+.legal h2{font-size:1.3rem;margin:34px 0 10px;text-align:left}
+.legal p,.legal li{color:var(--text);font-weight:500;line-height:1.7;font-size:1.02rem}
+.legal p{margin-bottom:12px}
+.legal ul{margin:0 0 12px 1.2em;list-style:disc}
+.legal a{color:#1d52b0;text-decoration:underline}
+.legal .upd{color:var(--muted);font-size:.9rem;font-weight:600;margin-bottom:6px}
+.legal-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-bottom:12px;font-weight:600}
+.legal-links a{color:#fff}
+.legal-links a:hover{text-decoration:underline}
