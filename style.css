@@ -49,7 +49,7 @@ li:hover>.drop,li:focus-within>.drop{opacity:1;visibility:visible;transform:none
 .hero h1{font-size:clamp(2.5rem,5.4vw,4.2rem);line-height:1.04;color:#fff;font-weight:800;letter-spacing:-.025em;max-width:680px;text-shadow:0 2px 24px rgba(0,0,0,.25)}
 .hero h1 span{display:block;font-weight:500;font-size:.78em;letter-spacing:-.02em;margin-top:10px;color:#f6d58a}
 .hero p{max-width:500px;margin:26px 0 32px;font-size:1.12rem;color:#e4ecf8;font-weight:500}
-.hero::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-1px;height:70px;background:#fff;border-radius:50% 50% 0 0/100% 100% 0 0;z-index:3}
+.hero::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-1px;height:70px;background:#0e2a5c;border-radius:50% 50% 0 0/100% 100% 0 0;z-index:3}
 @media(prefers-reduced-motion:reduce){.hero-img{animation:none}.hero .eyebrow,.hero h1,.hero p,.hero .btn{animation:none;opacity:1}}
 
 /* ---------- Piliers ---------- */
@@ -57,8 +57,13 @@ li:hover>.drop,li:focus-within>.drop{opacity:1;visibility:visible;transform:none
 .pillar{text-align:center;padding:6px 20px;border-right:1px solid var(--line)}
 .pillar:last-child{border-right:0}
 .pillar svg{width:54px;height:54px;margin:0 auto 6px;fill:#12439a}
-.pillar h3{font-size:1.35rem;color:var(--navy);font-weight:800;line-height:1.2}
-.pillar p{color:var(--muted);font-size:1.02rem;font-weight:500}
+.pillbar{background:#0e2a5c}
+.pillbar .pillars{padding:6px 0 60px}
+.pillar{border-color:rgba(255,255,255,.16)!important}
+.pillar svg{fill:#f0b840!important}
+.pillar svg path[stroke]{stroke:#f0b840!important}
+.pillar h3{font-size:1.35rem;color:#fff;font-weight:800;line-height:1.2}
+.pillar p{color:#c5d3ea;font-size:1.02rem;font-weight:500}
 
 /* ---------- Sections ---------- */
 section{padding:56px 0}
