@@ -431,3 +431,9 @@ footer{background:#fff;margin-top:0}
 .hs-tag{position:absolute;z-index:4;right:28px;bottom:104px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font-weight:700;font-size:.95rem;padding:9px 18px;border-radius:99px;opacity:0;transition:opacity .4s}
 .hs-tag.on{opacity:1}
 @media(max-width:900px){.hs-pc::before{width:100%;background-position:62% center;-webkit-mask-image:none;mask-image:none;opacity:.55}.hs-tag{right:16px;bottom:88px;font-size:.85rem}}
+
+.foot-mail{font-weight:700;font-size:.95rem;margin:0}
+.foot-mail a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.partner{margin-top:26px;padding:20px 24px;border-radius:14px;background:#fff7e0;border:2px solid var(--gold);color:var(--navy);font-size:1.05rem;line-height:1.5}
+.partner b{display:block;font-size:1.15rem;margin-bottom:4px}
+@media(max-width:900px){.foot-mail{width:100%}}
