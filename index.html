@@ -38,7 +38,20 @@
 
 <main>
   <div class="hero">
-    <div class="hero-img" role="img" aria-label="Camion de transport du bois en Colombie-Britannique"></div>
+    <div class="hslides" aria-hidden="true">
+      <div class="hs hs-pc on" data-ms="7500"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/p5.jpg" data-label="Excavation"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/remorquage.jpg" data-label="Remorquage"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/auto.jpg" data-label="Garages"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/camions.jpg" data-label="Camions et transport lourd"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/toiture.jpg" data-label="Toiture"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/paysagement.jpg" data-label="Paysagement"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/plomberie.jpg" data-label="Plomberie"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/cvc.jpg" data-label="Chauffage, ventilation et climatisation"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/deneigement.jpg" data-label="Déneigement"></div>
+      <div class="hs hs-sec" data-ms="2600" data-bg="img/ebenisterie.jpg" data-label="Ébénisterie"></div>
+    </div>
+    <div class="hs-tag" id="hsTag"></div>
     <div class="wrap">
       <div class="eyebrow">VISINORD</div>
       <h1>Votre métier, c'est le terrain.<span>Le numérique, c'est notre affaire.</span></h1>
@@ -151,5 +164,19 @@
   <div class="copy"><ul class="legal-links"><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="confidentialite.html">Politique de confidentialité</a></li><li><a href="conditions.html">Conditions d'utilisation</a></li></ul><div>© 2026 Visinord, une entreprise de NovekAI LTD. Tous droits réservés.</div></div>
 </footer>
 
+<script>
+(function(){
+  var sl=[].slice.call(document.querySelectorAll('.hs')),tag=document.getElementById('hsTag');
+  if(!sl.length||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var i=0;
+  function load(){sl.forEach(function(e){if(e.dataset.bg)e.style.backgroundImage='url('+e.dataset.bg+')'})}
+  function show(n){
+    sl[i].classList.remove('on');i=n;sl[i].classList.add('on');
+    if(tag){var l=sl[i].dataset.label;tag.textContent=l||'';tag.classList.toggle('on',!!l)}
+    setTimeout(function(){show((i+1)%sl.length)},+sl[i].dataset.ms);
+  }
+  window.addEventListener('load',function(){load();setTimeout(function(){show(1)},+sl[0].dataset.ms)});
+})();
+</script>
 </body>
 </html>

@@ -417,3 +417,17 @@ footer{background:#fff;margin-top:0}
 .info .solve{padding:34px 32px}
 .banner .btn{position:relative}
 @media(max-width:900px){.grid3{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.proof{grid-template-columns:1fr}.sec-hero{padding:64px 0 56px}.stile-wide{aspect-ratio:4/3}}
+
+/* ---------- Défilement du héros ---------- */
+.hslides{position:absolute;inset:0;z-index:0;background:#0e2a5c;overflow:hidden}
+.hs{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;background-size:cover;background-position:center}
+.hs.on{opacity:1}
+.hs-sec.on{animation:kenburns 6s ease-out both}
+.hs-sec::after{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(9,28,66,.9) 0%,rgba(14,42,92,.72) 45%,rgba(14,42,92,.25) 100%)}
+.hs-pc::before{content:"";position:absolute;top:0;bottom:0;right:0;width:68%;background:url(img/hero-pc.jpg) 12% center/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 32%);mask-image:linear-gradient(90deg,transparent 0,#000 32%);transform-origin:60% 50%}
+.hs-pc.on::before{animation:pcslow 16s ease-in-out both}
+@keyframes pcslow{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hs-pc::after{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(9,28,66,.18) 0%,rgba(9,28,66,0) 45%)}
+.hs-tag{position:absolute;z-index:4;right:28px;bottom:104px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font-weight:700;font-size:.95rem;padding:9px 18px;border-radius:99px;opacity:0;transition:opacity .4s}
+.hs-tag.on{opacity:1}
+@media(max-width:900px){.hs-pc::before{width:100%;background-position:62% center;-webkit-mask-image:none;mask-image:none;opacity:.55}.hs-tag{right:16px;bottom:88px;font-size:.85rem}}
